@@ -1,0 +1,7 @@
+user_id,event_time,event_type,page
+u1,2026-05-01 10:00:00,click,home
+u2,2026-05-01 10:01:00,view,products
+u1,2026-05-01 10:00:00,click,home
+u3,2026-05-01 10:02:00,click,cart
+u2,2026-05-01 10:01:00,view,products
+u1,2026-05-01 10:05:00,click,checkout

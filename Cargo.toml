@@ -1,0 +1,9 @@
+[package]
+name = "streaming-dedup-rust"
+version = "1.0.0"
+edition = "2021"
+description = "A Rust CLI tool for streaming CSV deduplication using exact HashSet and approximate Bloom Filter modes."
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+csv = "1"
